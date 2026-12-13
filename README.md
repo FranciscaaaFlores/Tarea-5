@@ -127,8 +127,8 @@ Cabe recalcar que esta última gráfica se utilizó más que nada para entender 
 Para ejecutar el código se necesitan las librerías `numpy`, `scipy`, `scikit-image` y `matplotlib`. El archivo `tarea5.mat` debe estar en la misma carpeta que `P1.py` (ya está incluido en el repositorio), y basta con ejecutar el archivo `P1.py` para obtener los cinco vértices.
 
 ### Salida:
-En este momento, la salida del código es una figura con dos imágenes, que muestran los últimos resultados de la implementación. Esto es, a la derecha los bordes conseguidos 
-tras el preprocesamiento y a la izquierda un mapa de votos del acumulador en z = 80 (se eligió este corte ya que quedaba a la mitad de la imagen de 160x160x160, en donde
+En este momento, la salida del código es una figura con dos imágenes, que muestran los últimos resultados de la implementación. Esto es, a la izquierda los bordes conseguidos 
+tras el preprocesamiento y a la derecha un mapa de votos del acumulador en z = 80 (se eligió este corte ya que quedaba a la mitad de la imagen de 160x160x160, en donde
 además los artefactos se observaban en el eje z).
 Una vez cerrada la ventana de la imagen, se imprimen primero los cinco vértices detectados en orden, en donde además se indica el eje al que pertenece cada uno (el orden es X, Y, Z, 
 y los índices utilizan la convención en donde se comienza desde 0). A continuación de los cinco vértices se imprimen 10 arreglos con la cantidad de votos que obtuvieron. Estos representan
