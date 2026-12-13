@@ -14,7 +14,7 @@ las siguientes funciones:
   2. **"axis"**: Eje en el cual se calcula el gradiente. axis = 0 (eje x), axis = 1 (eje y), axis = 2 (eje z). 
 - apply_hysteresis_threshold(datos, TH_LOW, TH_HIGH), que recibe tres parámetros principales:
   1. **"datos"**: Datos a los que se le busca aplicar la histéresis. En este caso, estos corresponden a la magnitud del gradiente de Sobel.
-  2. **"TH_LOW"**: umbral bajo de histéresis. Se busca que presente los artefactos en su forma circular, sin convertirlos en manchas negras. Por esta razón, en el código
+  2. **"TH_LOW"**: umbral bajo de histéresis. Se busca que presente los artefactos en su forma circular, sin convertirlos en manchas blancas. Por esta razón, en el código
   su valor es de 3.
   3. **"TH_HIGH"**: umbral alto de histéresis. Se busca que su valor elimine la anatomía del cerebro, y se enfoque exclusivamente en los artefactos. Por esta razón, en el código
   su valor es de 10.
@@ -41,9 +41,8 @@ las siguientes funciones:
   3. **"min_distance"**: indica la distancia mínima que debe haber entre dos máximos detectados. Se utiliza para evitar identificar múltiples veces un mismo artefacto, para lo que
   se le ha asignado un valor de 5 vóxels.
 
-### Cómo usar:
-El código no cuenta con interfaz gráfica, y los vértices se entregan de forma automática una vez se ejecuta el código. Si se desea ver de forma gráfica el progreso del
-procedimiento se tiene una serie de gráficas comentadas que se pueden descomentar para ver su resultado.
+### Instrucciones de ejecución, cómo usar:
+El código no cuenta con interfaz gráfica, y los vértices se entregan de forma automática una vez se ejecuta el código. Si se desea ver de forma gráfica el progreso del procedimiento se tiene una serie de gráficas comentadas que se pueden descomentar para ver su resultado.
 
 1) Si se quiere ver la imagen original vs la imagen con el filtro gaussiano, se debe descomentar:
 ```python
@@ -124,7 +123,7 @@ Por último, si se quiere ver un corte en el x, en el eje y, y en el eje z de la
 
 # plt.show()
 ```
-Cabe recalcar que esta última gráfica se utilizó más que nada para entender el problema, y poder visualizar fácilmente a qué artefactos hacía referencia el enunciado.
+Cabe recalcar que esta última gráfica se utilizó más que nada para entender el problema, y poder visualizar fácilmente a qué artefactos hacía referencia el enunciado. 
 
 ### Salida:
 En este momento, la salida del código es una figura con dos imágenes, que muestran los últimos resultados de la implementación. Esto es, a la derecha los bordes conseguidos 
