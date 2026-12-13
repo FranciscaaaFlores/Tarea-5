@@ -1,5 +1,4 @@
 # Tarea 5
-En este repositorio se encuentra un archivo asociado a la pregunta 1 de la Tarea 4 
 ## Detección de artefactos de streaking en QSM
 Para cumplir con el objetivo de la tarea, el cual era lograr identificar los cinco vértices en los que se localizan los artefactos de streaking, el procedimiento
 se dividió en 3 etapas principales.
