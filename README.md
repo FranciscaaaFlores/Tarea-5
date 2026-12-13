@@ -124,6 +124,7 @@ Por último, si se quiere ver un corte en el x, en el eje y, y en el eje z de la
 # plt.show()
 ```
 Cabe recalcar que esta última gráfica se utilizó más que nada para entender el problema, y poder visualizar fácilmente a qué artefactos hacía referencia el enunciado. 
+Para ejecutar el código se necesitan las librerías `numpy`, `scipy`, `scikit-image` y `matplotlib`. El archivo `tarea5.mat` debe estar en la misma carpeta que `P1.py` (ya está incluido en el repositorio), y basta con ejecutar el archivo `P1.py` para obtener los cinco vértices.
 
 ### Salida:
 En este momento, la salida del código es una figura con dos imágenes, que muestran los últimos resultados de la implementación. Esto es, a la derecha los bordes conseguidos 
